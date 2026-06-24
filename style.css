@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+}
+header {
+    display: flex;
+    background-color: rgb(170, 86, 248);
+    
+}
+
+footer {
+    background-color: black;
+}
+
+.visual {
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px 100px 50px 100px;
+    padding: 10px;
+    box-shadow: 8px 10px 45px -2px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 8px 10px 45px -2px rgba(0,0,0,0.75);
+    -moz-box-shadow: 8px 10px 45px -2px rgba(0,0,0,0.75);
+}
+
+menu{
+    display: flex;
+    justify-content: space-around;
+}
+
+.visual img {
+    display: flex;
+    align-items: center;
+    padding: 0px;
+    border-radius: 15px;
+}
